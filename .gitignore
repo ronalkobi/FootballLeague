@@ -1,0 +1,13 @@
+# Node
+football-league/frontend/node_modules/
+football-league/frontend/dist/
+
+# Java
+backend/backend/target/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+backend/backend/src/main/resources/application.properties
